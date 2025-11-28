@@ -10,8 +10,7 @@
 - new image to show. also updates image count
 ```
 {
-    "type": "status",
-    "status": "new_img",
+    "type": "img",
     "value": "http://url_to_image..."
 }
 ```
