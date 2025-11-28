@@ -1,12 +1,4 @@
-# backend -> frontend
-## update status
-- update time since last message
-```
-{
-    "type": "status",
-    "type": "new_msg",
-}
-```
+# uav -> frontend
 - set current mode to idle
 ```
 {
@@ -15,20 +7,12 @@
     "value": "Idle"
 }
 ```
-- drone connnected (also for disconnect)
-```
-{
-    "type": "status",
-    "status": "connection",
-    "value": "yes"
-}
-```
 - new image to show. also updates image count
 ```
 {
     "type": "status",
     "status": "new_img",
-    "value": "filename_to_load"
+    "value": "http://url_to_image..."
 }
 ```
 
@@ -43,10 +27,9 @@
         "timeSinceMessage": ""
         "logs": [...{"severity": "normal..", "message": "msg string"}]
     },
-    "imageName": ""
+    "imageURL": "http://abc.com"
 }
 ```
-
 
 ## logs
 - new incoming log, varying levels of severity
@@ -72,7 +55,7 @@
 }
 ```
 
-# frontend -> backend
+# frontend -> uav
 ## send command to UAV
 - try to connect drone
 ```
@@ -85,6 +68,6 @@
 ```
 {
     "type": "command",
-    "command": "request_photo"
+    "command": "take_photo"
 }
 ```
