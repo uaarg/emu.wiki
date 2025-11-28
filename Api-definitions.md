@@ -11,7 +11,7 @@
 ```
 {
     "type": "img",
-    "value": "http://url_to_image..."
+    "value": "path_to_img"
 }
 ```
 
